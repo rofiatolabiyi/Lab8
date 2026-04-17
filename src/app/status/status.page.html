@@ -1,0 +1,39 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Set Status Page</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  
+<ion-list>
+  <ion-radio-group [(ngModel)] ="status">
+    <!--new item-->
+    <ion-item>
+      <ion-label>Happy</ion-label>
+      <!--sets radio button to the end -->
+      <ion-radio slot="end" value="Happy"></ion-radio>
+    </ion-item>
+    <!--new item-->
+     <ion-item>
+      <ion-label>Sad</ion-label>
+      <!--sets radio button to the end -->
+      <ion-radio slot="end" value="Sad"></ion-radio>
+    </ion-item>
+    <!--new item-->
+     <ion-item>
+      <ion-label>Lazy</ion-label>
+      <!--sets radio button to the end -->
+      <ion-radio slot="end" value="Lazy"></ion-radio>
+    </ion-item>
+     <!--new item-->
+     <ion-item>
+      <ion-label>Energetic</ion-label>
+      <!--sets radio button to the end -->
+      <ion-radio slot="end" value="Energetic"></ion-radio>
+    </ion-item>
+  </ion-radio-group>
+</ion-list>
+<!--save button-->
+<ion-button (click)="saveStatus()">SAVE</ion-button>
+</ion-content>
